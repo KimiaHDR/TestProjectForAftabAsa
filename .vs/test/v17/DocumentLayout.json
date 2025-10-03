@@ -1,0 +1,216 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tarahan\\source\\repos\\test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|c:\\users\\tarahan\\source\\repos\\test\\test\\dbcontext\\dbtestproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|solutionrelative:test\\dbcontext\\dbtestproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|c:\\users\\tarahan\\source\\repos\\test\\test\\migrations\\dbtestprojectmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|solutionrelative:test\\migrations\\dbtestprojectmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|c:\\users\\tarahan\\source\\repos\\test\\test\\migrations\\20251003171914_first migraion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|solutionrelative:test\\migrations\\20251003171914_first migraion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|c:\\users\\tarahan\\source\\repos\\test\\test\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|solutionrelative:test\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|c:\\users\\tarahan\\source\\repos\\test\\test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|solutionrelative:test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|c:\\users\\tarahan\\source\\repos\\test\\test\\allservices\\commonservices\\application\\services\\panelidentityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|solutionrelative:test\\allservices\\commonservices\\application\\services\\panelidentityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|c:\\users\\tarahan\\source\\repos\\test\\test\\allservices\\userservice\\application\\contracts\\validator\\myauthorize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|solutionrelative:test\\allservices\\userservice\\application\\contracts\\validator\\myauthorize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|c:\\users\\tarahan\\source\\repos\\test\\test\\allservices\\userservice\\application\\services\\tokengeneration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|solutionrelative:test\\allservices\\userservice\\application\\services\\tokengeneration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|c:\\users\\tarahan\\source\\repos\\test\\test\\allservices\\userservice\\application\\contracts\\dtos\\jwtclaimsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|solutionrelative:test\\allservices\\userservice\\application\\contracts\\dtos\\jwtclaimsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|c:\\users\\tarahan\\source\\repos\\test\\test\\allservices\\userservice\\domain\\exceptions\\authenticateandauthorizeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5561A7-3713-4371-9458-E2D77F027DD7}|test\\test.csproj|solutionrelative:test\\allservices\\userservice\\domain\\exceptions\\authenticateandauthorizeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 315,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DBTestProjectModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\Migrations\\DBTestProjectModelSnapshot.cs",
+              "RelativeDocumentMoniker": "test\\Migrations\\DBTestProjectModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\Migrations\\DBTestProjectModelSnapshot.cs",
+              "RelativeToolTip": "test\\Migrations\\DBTestProjectModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:35:59.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\appsettings.json",
+              "RelativeDocumentMoniker": "test\\appsettings.json",
+              "ToolTip": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\appsettings.json",
+              "RelativeToolTip": "test\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-03T17:27:48.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\Program.cs",
+              "RelativeDocumentMoniker": "test\\Program.cs",
+              "ToolTip": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\Program.cs",
+              "RelativeToolTip": "test\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:27:35.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20251003171914_first migraion.cs",
+              "DocumentMoniker": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\Migrations\\20251003171914_first migraion.cs",
+              "RelativeDocumentMoniker": "test\\Migrations\\20251003171914_first migraion.cs",
+              "ToolTip": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\Migrations\\20251003171914_first migraion.cs",
+              "RelativeToolTip": "test\\Migrations\\20251003171914_first migraion.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:19:14.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DBTestProject.cs",
+              "DocumentMoniker": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\DBContext\\DBTestProject.cs",
+              "RelativeDocumentMoniker": "test\\DBContext\\DBTestProject.cs",
+              "ToolTip": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\DBContext\\DBTestProject.cs",
+              "RelativeToolTip": "test\\DBContext\\DBTestProject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:06:36.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PanelIdentityService.cs",
+              "DocumentMoniker": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\AllServices\\CommonServices\\Application\\Services\\PanelIdentityService.cs",
+              "RelativeDocumentMoniker": "test\\AllServices\\CommonServices\\Application\\Services\\PanelIdentityService.cs",
+              "ToolTip": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\AllServices\\CommonServices\\Application\\Services\\PanelIdentityService.cs",
+              "RelativeToolTip": "test\\AllServices\\CommonServices\\Application\\Services\\PanelIdentityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:06:41.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MyAuthorize.cs",
+              "DocumentMoniker": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\AllServices\\UserService\\Application\\Contracts\\Validator\\MyAuthorize.cs",
+              "RelativeDocumentMoniker": "test\\AllServices\\UserService\\Application\\Contracts\\Validator\\MyAuthorize.cs",
+              "ToolTip": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\AllServices\\UserService\\Application\\Contracts\\Validator\\MyAuthorize.cs",
+              "RelativeToolTip": "test\\AllServices\\UserService\\Application\\Contracts\\Validator\\MyAuthorize.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:06:34.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TokenGeneration.cs",
+              "DocumentMoniker": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\AllServices\\UserService\\Application\\Services\\TokenGeneration.cs",
+              "RelativeDocumentMoniker": "test\\AllServices\\UserService\\Application\\Services\\TokenGeneration.cs",
+              "ToolTip": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\AllServices\\UserService\\Application\\Services\\TokenGeneration.cs",
+              "RelativeToolTip": "test\\AllServices\\UserService\\Application\\Services\\TokenGeneration.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:06:33.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JwtClaimsDto.cs",
+              "DocumentMoniker": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\AllServices\\UserService\\Application\\Contracts\\Dtos\\JwtClaimsDto.cs",
+              "RelativeDocumentMoniker": "test\\AllServices\\UserService\\Application\\Contracts\\Dtos\\JwtClaimsDto.cs",
+              "ToolTip": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\AllServices\\UserService\\Application\\Contracts\\Dtos\\JwtClaimsDto.cs",
+              "RelativeToolTip": "test\\AllServices\\UserService\\Application\\Contracts\\Dtos\\JwtClaimsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:06:31.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthenticateAndAuthorizeConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\AllServices\\UserService\\Domain\\Exceptions\\AuthenticateAndAuthorizeConfig.cs",
+              "RelativeDocumentMoniker": "test\\AllServices\\UserService\\Domain\\Exceptions\\AuthenticateAndAuthorizeConfig.cs",
+              "ToolTip": "C:\\Users\\Tarahan\\source\\repos\\test\\test\\AllServices\\UserService\\Domain\\Exceptions\\AuthenticateAndAuthorizeConfig.cs",
+              "RelativeToolTip": "test\\AllServices\\UserService\\Domain\\Exceptions\\AuthenticateAndAuthorizeConfig.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAQwHwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:14:47.327Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 400,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "ContainingType": "test.AllServices.UserService.API.Controllers.UserController",
+    "Method": "EnterPass",
+    "RelativePath": "User/EnterPass",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "enterPassDto",
+        "Type": "test.AllServices.UserService.Application.Contracts.Dtos.EnterPassDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "test.AllServices.UserService.API.Controllers.UserController",
+    "Method": "GetProfile",
+    "RelativePath": "User/GetProfile",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "panelIdentityDto",
+        "Type": "test.AllServices.CommonServices.Application.Contracts.Dtos.PanelIdentityDto\u00601[[System.Object, System.Private.CoreLib, Version=7.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "test.AllServices.UserService.API.Controllers.UserController",
+    "Method": "GetVerifyCode",
+    "RelativePath": "User/GetVerifyCode",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "code",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "test.AllServices.UserService.API.Controllers.UserController",
+    "Method": "LoginWhithPhone",
+    "RelativePath": "User/LoginWhithPhone",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginWithPhoneDto",
+        "Type": "test.AllServices.UserService.Application.Contracts.Dtos.LoginWithPhoneDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "test.AllServices.UserService.API.Controllers.UserController",
+    "Method": "NewRefreshToken",
+    "RelativePath": "User/NewRefreshToken",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "test.AllServices.UserService.API.Controllers.UserController",
+    "Method": "SetPass",
+    "RelativePath": "User/SetPass",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "setPassDto",
+        "Type": "test.AllServices.UserService.Application.Contracts.Dtos.SetPasswordDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "test.AllServices.UserService.API.Controllers.UserController",
+    "Method": "VerifyPhone",
+    "RelativePath": "User/VerifyPhone",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "verifyPhoneDto",
+        "Type": "test.AllServices.UserService.Application.Contracts.Dtos.VerifyPhoneDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
